@@ -1,6 +1,6 @@
 {
   "name": "win95-newtab",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Win95/vaporwave themed newtab page",
   "scripts": {
     "compileStyle": "gulp compileStyle",
